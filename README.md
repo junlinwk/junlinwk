@@ -14,35 +14,39 @@ I design and ship software end-to-end, with an emphasis on developer experience,
 
 ## 🌟 Featured Projects
 
+### Textbook-Tutorial-Toolkit (TTT)
+A turnkey publishing toolkit to turn lecture slides into publication-grade textbooks through a multi-stage QA pipeline (HTML/PDF/EPUB), paired with a offline-synced Web Reader for all platforms.</br>
+
+
+> **Reader:** [Reader Link](https://textbook-reader.pages.dev)
+
 ### AI Workbench
 A full-stack AI workspace supporting multi-provider chat, conversation branching, visual task graphs, and offline-first operation.
 
-**Live Demo:** [ai-workbench-pro.vercel.app](https://ai-workbench-pro.vercel.app)
-**Repository:** [junlinwk/AI_Workbench_Pro](https://github.com/junlinwk/AI_Workbench_Pro)
+> **Live Demo:** [ai-workbench-pro.vercel.app](https://ai-workbench-pro.vercel.app) </br>
+> **Repository:** [junlinwk/AI_Workbench_Pro](https://github.com/junlinwk/AI_Workbench_Pro)
+
 
 ### e3cli
 A command-line tool for NYCU E3 Moodle automation, providing course synchronization, materials download, assignment tracking, and homework submission.
 
-**Repository:** [junlinwk/e3cli](https://github.com/junlinwk/e3cli)
+> **Repository:** [junlinwk/e3cli](https://github.com/junlinwk/e3cli)
 
-
-### Textbook-Tutorial-Toolkit (TTT)
-A turnkey publishing toolkit to turn lecture slides into publication-grade textbooks through a multi-stage QA pipeline (HTML/PDF/EPUB), paired with a synced Web Reader for all platforms.
 
 ### Claude Telegram Bridge
 A Telegram interface for controlling the Claude Code CLI remotely, with mobile-friendly permission management and workflow controls.
 
-**Repository:** [junlinwk/claude-telegram-bridge](https://github.com/junlinwk/claude-telegram-bridge)
+> **Repository:** [junlinwk/claude-telegram-bridge](https://github.com/junlinwk/claude-telegram-bridge)
 
 ### Audio Latency Workbench
 A browser-based tool for measuring audio output latency, built with the Web Audio API and a visual timing interface.
 
-**Repository:** [junlinwk/audio-latency-workbench](https://github.com/junlinwk/audio-latency-workbench)
+> **Repository:** [junlinwk/audio-latency-workbench](https://github.com/junlinwk/audio-latency-workbench)
 
 ### Blackjack Vanilla Engine
 A high-fidelity Blackjack simulation featuring 3D card animations, persistent state, and real-time basic strategy guidance.
 
-**Repository:** [junlinwk/Blackjack-vanilla-engine-webgame](https://github.com/junlinwk/Blackjack-vanilla-engine-webgame)
+> **Repository:** [junlinwk/Blackjack-vanilla-engine-webgame](https://github.com/junlinwk/Blackjack-vanilla-engine-webgame)
 
 ---
 

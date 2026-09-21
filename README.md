@@ -25,6 +25,10 @@ A command-line tool for NYCU E3 Moodle automation, providing course synchronizat
 
 **Repository:** [junlinwk/e3cli](https://github.com/junlinwk/e3cli)
 
+
+### Textbook-Tutorial-Toolkit (TTT)
+A turnkey publishing toolkit to turn lecture slides into publication-grade textbooks through a multi-stage QA pipeline (HTML/PDF/EPUB), paired with a synced Web Reader for all platforms.
+
 ### Claude Telegram Bridge
 A Telegram interface for controlling the Claude Code CLI remotely, with mobile-friendly permission management and workflow controls.
 

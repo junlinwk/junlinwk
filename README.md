@@ -6,13 +6,13 @@ Software engineer building AI tooling, automation utilities, and full-stack web 
 
 ---
 
-## 🌟 About
+## About
 
 I design and ship software end-to-end, with an emphasis on developer experience, system reliability, and pragmatic problem-solving. My recent work focuses on integrating large language models into productive workflows, automating manual processes, and building polished user-facing interfaces.
 
 ---
 
-## 🌟 Featured Projects
+## Featured Projects
 
 ### Textbook-Tutorial-Toolkit (TTT)
 A turnkey publishing toolkit to turn lecture slides into publication-grade textbooks through a multi-stage QA pipeline (HTML/PDF/EPUB), paired with a offline-synced Web Reader for all platforms.</br>
@@ -50,7 +50,7 @@ A high-fidelity Blackjack simulation featuring 3D card animations, persistent st
 
 ---
 
-## 🌟 Technical Skills
+## Technical Skills
 
 **Languages**
 
@@ -94,7 +94,7 @@ A high-fidelity Blackjack simulation featuring 3D card animations, persistent st
 
 ---
 
-## 🌟 Current Focus
+## Current Focus
 
 - AI-assisted productivity tooling
 - Command-line automation and developer utilities
@@ -103,7 +103,7 @@ A high-fidelity Blackjack simulation featuring 3D card animations, persistent st
 
 ---
 
-## 🌟 Contact
+## Contact
 
 For collaboration inquiries or project discussions, feel free to reach out via GitHub, LinkedIn, X, or email.
 
